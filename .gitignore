@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Go build
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Dependency directories
+vendor/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+
+# Test data and output
+/test_data/output/
+image_optim
+
+# Logs
+*.log
+
+# Others
+*.tmp
+*.bak
