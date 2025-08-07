@@ -11,7 +11,7 @@ import (
 	"time"
 
 	"github.com/chai2010/webp"
-	"github.com/nfnt/resize"
+	"github.com/disintegration/imaging"
 )
 
 type ImageProcessor struct {
@@ -216,7 +216,7 @@ func (p *ImageProcessor) resizeImage(img image.Image) image.Image {
 		newWidth = uint(width * p.maxSize / height)
 	}
 
-	return resize.Resize(newWidth, newHeight, img, resize.Lanczos3)
+	return imaging.Resize(img, int(newWidth), int(newHeight), imaging.Lanczos)
 }
 
 func (p *ImageProcessor) isImageFile(path string) bool {
